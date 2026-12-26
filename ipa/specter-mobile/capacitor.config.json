@@ -1,0 +1,12 @@
+{
+  "appId": "com.specter.walletsimulator",
+  "appName": "Specter Wallet",
+  "webDir": "../specter-simulator",
+  "server": {
+    "appStartPath": "app.html",
+    "androidScheme": "https"
+  },
+  "ios": {
+    "backgroundColor": "#121212"
+  }
+}

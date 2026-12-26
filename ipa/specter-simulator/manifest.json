@@ -1,0 +1,20 @@
+{
+  "name": "Specter Wallet",
+  "short_name": "Specter Wallet",
+  "description": "An independent, local-only crypto wallet simulator. Every balance, price and transaction is fictional and editable.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#121116",
+  "theme_color": "#AB9FF2",
+  "categories": ["finance", "utilities"],
+  "icons": [
+    {
+      "src": "icons/specter.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

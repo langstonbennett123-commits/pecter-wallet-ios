@@ -1,0 +1,24 @@
+{
+  "name": "specter-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Native iOS/Android shell for Specter Wallet (Capacitor 9, Swift Package Manager, iOS 16+).",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "sync": "cap sync ios",
+    "sync:all": "cap sync",
+    "android": "cap open android",
+    "ios": "cap open ios",
+    "ios:ipa": "bash scripts/build-ipa.sh"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/ios": "^9.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.1"
+  }
+}
